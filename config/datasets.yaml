@@ -1,0 +1,17 @@
+# 데이터셋 이름 -> 바이낸스 아카이브 위치와 파티션 규칙
+# market: um(USDT 무기한선물) | spot
+# freq:   monthly | daily   (아카이브 폴더)
+# partition: 파일 경로 키. 마지막 키가 파일명이 된다.
+um_klines_1m:     {market: um,   kind: klines,          interval: 1m, freq: monthly, partition: [symbol, year, month]}
+um_klines_1h:     {market: um,   kind: klines,          interval: 1h, freq: monthly, partition: [symbol, year, month]}
+um_klines_1d:     {market: um,   kind: klines,          interval: 1d, freq: monthly, partition: [symbol, year, month]}
+um_markprice_1h:  {market: um,   kind: markPriceKlines, interval: 1h, freq: monthly, partition: [symbol, year, month]}
+um_indexprice_1h: {market: um,   kind: indexPriceKlines,interval: 1h, freq: monthly, partition: [symbol, year, month]}
+um_premium_1h:   {market: um,   kind: premiumIndexKlines,interval: 1h, freq: monthly, partition: [symbol, year, month]}
+um_funding:       {market: um,   kind: fundingRate,     interval: null, freq: monthly, partition: [symbol, year, month]}
+um_metrics:       {market: um,   kind: metrics,         interval: null, freq: daily,   partition: [symbol, date]}
+um_bookdepth:     {market: um,   kind: bookDepth,       interval: null, freq: daily,   partition: [symbol, date]}
+um_aggtrades:     {market: um,   kind: aggTrades,       interval: null, freq: daily,   partition: [symbol, date]}
+spot_klines_1m:   {market: spot, kind: klines,          interval: 1m, freq: monthly, partition: [symbol, year, month]}
+spot_klines_1h:   {market: spot, kind: klines,          interval: 1h, freq: monthly, partition: [symbol, year, month]}
+spot_klines_1d:   {market: spot, kind: klines,          interval: 1d, freq: monthly, partition: [symbol, year, month]}

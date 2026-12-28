@@ -1,0 +1,12 @@
+.venv/
+data/
+*.parquet
+.env
+__pycache__/
+.pytest_cache/
+.superpowers/
+*.log
+logs/
+.env.*
+!.env.example
+CLAUDE.md

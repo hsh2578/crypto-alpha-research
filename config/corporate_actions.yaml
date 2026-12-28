@@ -1,0 +1,2 @@
+# 심볼 유지한 채 가격 단위가 바뀐 날 (research/universe_criteria.md). 그날 수익률 null + 보유분 전날 청산.
+- {symbol: BNXUSDT, date: 2023-02-22, factor: 0.01}
