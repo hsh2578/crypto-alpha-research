@@ -4,7 +4,7 @@
 
 ## 필요한 것
 
-- 체결 엔진: [rl-order-execution](https://github.com/minjunxjang/rl-order-execution) (모의체결기 C 코드, 호가창 복원, 학습기). 이 폴더의 스크립트를 엔진의 `src/` 에 복사해 실행한다.
+- 체결 엔진(팀 공동 개발): [rl-order-execution](https://github.com/minjunxjang/rl-order-execution) (모의체결기 C 코드, 호가창 복원, 학습기). 이 폴더의 스크립트를 엔진의 `src/` 에 복사해 실행한다.
 - 자료: Zenodo 24563234 의 2026년 7월 `trades_202607.tar`, `{coin}_orders_202607.tar`(SOL·BTC·XRP·NEAR·WLD·ZEC·PUMP), 바이낸스 현물 aggTrades(엔진의 `spot_*.py`가 받음). 약 21GB.
 
 ## 파일
